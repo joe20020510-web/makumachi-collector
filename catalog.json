@@ -1,0 +1,859 @@
+{
+  "schema": 1,
+  "generatedAt": "2027-01-01T10:00:00+09:00",
+  "origin": "初版収録・公式案内に基づく（自動巡回前）",
+  "events": [
+    {
+      "id": "takarazuka-elisabeth",
+      "title": "エリザベート－愛と死の輪舞－",
+      "org": "宝塚歌劇",
+      "venue": "東京宝塚劇場",
+      "genre": "宝塚",
+      "start": "2026-12-19",
+      "end": "2027-02-07",
+      "url": "https://kageki.hankyu.co.jp/revue/2026/elisabeth/ticket_tokyo.html",
+      "sourceId": "takarazuka",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [
+        {
+          "label": "公式リセール",
+          "kind": "resale",
+          "maxAge": null,
+          "price": null,
+          "conditions": "出品がある場合のみ。公演前日まで。",
+          "studentOnly": false,
+          "ageOn": "unknown",
+          "status": "unknown",
+          "url": "https://kageki.hankyu.co.jp/sp/news/20261114_001.html"
+        }
+      ],
+      "sales": [],
+      "status": "soldout",
+      "statusNote": "公式Webチケットの一般前売取扱分終了（2026-11-14告知）。リセールは別。",
+      "sessions": [],
+      "note": "公式Webチケットの完売告知：2026-11-14。"
+    },
+    {
+      "id": "takarazuka-tenkyuu",
+      "title": "天穹のアルテミス／Belle Époque",
+      "org": "宝塚歌劇",
+      "venue": "東京宝塚劇場",
+      "genre": "宝塚",
+      "start": "2027-02-13",
+      "end": "2027-03-28",
+      "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/ticket_tokyo.html",
+      "sourceId": "takarazuka",
+      "updated": "2027-01-01",
+      "price": 3500,
+      "offers": [
+        {
+          "label": "公式リセール",
+          "kind": "resale",
+          "maxAge": null,
+          "price": null,
+          "conditions": "一般前売の3日後から、公演前日まで。出品がある場合のみ。",
+          "studentOnly": false,
+          "ageOn": "unknown",
+          "status": "unknown"
+        }
+      ],
+      "sales": [
+        {
+          "date": "2026-12-05",
+          "kind": "lottery_start",
+          "label": "友の会 第1抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "lottery_end",
+          "label": "友の会 第1抽選",
+          "time": "23:00"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "result",
+          "label": "友の会 第1抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "lottery_start",
+          "label": "友の会 第2抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "lottery_end",
+          "label": "友の会 第2抽選",
+          "time": "23:00"
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "result",
+          "label": "友の会 第2抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "lottery_start",
+          "label": "友の会 第3抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "lottery_end",
+          "label": "友の会 第3抽選",
+          "time": "23:00"
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "result",
+          "label": "友の会 第3抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "lottery_start",
+          "label": "共通ID＋抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "lottery_end",
+          "label": "共通ID＋抽選",
+          "time": "23:00"
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "result",
+          "label": "共通ID＋抽選",
+          "time": "10:00"
+        },
+        {
+          "date": "2027-01-17",
+          "kind": "general",
+          "label": "一般前売",
+          "time": "10:00"
+        },
+        {
+          "date": "2027-01-20",
+          "kind": "resale",
+          "label": "公式リセール開始（出品時のみ）",
+          "time": ""
+        }
+      ],
+      "status": "upcoming",
+      "statusNote": "",
+      "sessions": [],
+      "note": "先行抽選は各会員区分の条件あり。"
+    },
+    {
+      "id": "nntt-nutcracker",
+      "title": "くるみ割り人形",
+      "org": "新国立劇場",
+      "venue": "新国立劇場 オペラパレス",
+      "genre": "バレエ",
+      "start": "2026-12-18",
+      "end": "2027-01-03",
+      "url": "https://www.nntt.jac.go.jp/ballet/nutcracker/index.html",
+      "sourceId": "nntt",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-10-03",
+          "kind": "presale",
+          "label": "会員先行開始",
+          "time": ""
+        },
+        {
+          "date": "2026-10-12",
+          "kind": "presale_end",
+          "label": "会員先行終了",
+          "time": ""
+        },
+        {
+          "date": "2026-10-18",
+          "kind": "general",
+          "label": "一般発売",
+          "time": ""
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "14:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "13:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "18:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "status": "unknown"
+        }
+      ],
+      "note": "1月公演日を収録。U25対象日・販売状況は劇場の案内で確認。"
+    },
+    {
+      "id": "shiki-lion",
+      "title": "ライオンキング",
+      "org": "劇団四季",
+      "venue": "有明四季劇場",
+      "genre": "ミュージカル",
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "url": "https://www.shiki.jp/applause/lionking/ticket_schedule/",
+      "sourceId": "shiki",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-09-26",
+          "kind": "presale",
+          "label": "四季の会先行",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/037991.html"
+        },
+        {
+          "date": "2026-10-03",
+          "kind": "general",
+          "label": "一般発売",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/037991.html"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": "掲載期間は発売対象期間。各回の空席は公式カレンダーで確認。"
+    },
+    {
+      "id": "shiki-aladdin",
+      "title": "アラジン",
+      "org": "劇団四季",
+      "venue": "電通四季劇場［海］",
+      "genre": "ミュージカル",
+      "start": "2027-01-02",
+      "end": "2027-06-30",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/037918.html",
+      "sourceId": "shiki",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-08-16",
+          "kind": "presale",
+          "label": "四季の会先行",
+          "time": ""
+        },
+        {
+          "date": "2026-08-23",
+          "kind": "general",
+          "label": "一般発売",
+          "time": ""
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": "掲載期間は発売対象期間。"
+    },
+    {
+      "id": "shiki-frozen",
+      "title": "アナと雪の女王",
+      "org": "劇団四季",
+      "venue": "JR東日本四季劇場［春］",
+      "genre": "ミュージカル",
+      "start": "2026-09-02",
+      "end": "2027-01-17",
+      "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4023&rid=0084",
+      "sourceId": "shiki",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-05-16",
+          "kind": "presale",
+          "label": "四季の会先行",
+          "time": "",
+          "url": "https://cms.shiki.jp/navi/news/renewinfo/037694.html"
+        },
+        {
+          "date": "2026-05-23",
+          "kind": "general",
+          "label": "一般発売",
+          "time": "",
+          "url": "https://cms.shiki.jp/navi/news/renewinfo/037694.html"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": "1/17千秋楽分は会員抽選で販売終了。他日程は公式カレンダーで確認。"
+    },
+    {
+      "id": "shiki-wicked",
+      "title": "ウィキッド",
+      "org": "劇団四季",
+      "venue": "JR東日本四季劇場［春］",
+      "genre": "ミュージカル",
+      "start": "2027-05-08",
+      "end": "2027-11-28",
+      "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4023&rid=0065",
+      "sourceId": "shiki-news",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2027-01-24",
+          "kind": "presale",
+          "label": "四季の会先行",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
+        },
+        {
+          "date": "2027-01-31",
+          "kind": "general",
+          "label": "一般発売",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "lottery_start",
+          "label": "四季の会フルコース事前抽選",
+          "time": "10:00",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "lottery_end",
+          "label": "四季の会フルコース事前抽選",
+          "time": "18:00",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
+          "date": "2027-01-21",
+          "kind": "result",
+          "label": "事前抽選結果（この日まで）",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        }
+      ],
+      "status": "upcoming",
+      "statusNote": "",
+      "sessions": [],
+      "note": "5/8〜11/28は案内にある事前抽選対象期間の範囲。抽選詳細は公式案内で確認。 会員フルコースの事前抽選は1/13 18:00まで。結果は1/21までに発表。"
+    },
+    {
+      "id": "horipro-neverland",
+      "title": "ファインディング・ネバーランド",
+      "org": "ホリプロ",
+      "venue": "日生劇場",
+      "genre": "ミュージカル",
+      "start": "2027-01-08",
+      "end": "2027-01-30",
+      "url": "https://horipro-stage.jp/news/findingneverland2027_ticket/",
+      "sourceId": "horipro",
+      "updated": "2027-01-01",
+      "price": 10000,
+      "offers": [
+        {
+          "label": "U25",
+          "kind": "age",
+          "maxAge": 25,
+          "price": 7500,
+          "conditions": "観劇当日に25歳以下。身分証必須、当日引換。見切れ席の場合あり。",
+          "studentOnly": false,
+          "ageOn": "performance",
+          "status": "unknown",
+          "url": "https://horipro-stage.jp/news/findingneverland2027_ticket/"
+        },
+        {
+          "label": "Yシート",
+          "kind": "age",
+          "maxAge": 20,
+          "price": 2000,
+          "conditions": "観劇当日に20歳以下、身分証必須。受付終了。",
+          "studentOnly": false,
+          "ageOn": "performance",
+          "status": "closed",
+          "end": "2026-10-04"
+        }
+      ],
+      "sales": [
+        {
+          "date": "2026-08-03",
+          "kind": "lottery_start",
+          "label": "抽選先行",
+          "time": "12:00"
+        },
+        {
+          "date": "2026-08-11",
+          "kind": "lottery_end",
+          "label": "抽選先行",
+          "time": "23:59"
+        },
+        {
+          "date": "2026-08-21",
+          "kind": "result",
+          "label": "ゴールド会員",
+          "time": ""
+        },
+        {
+          "date": "2026-08-25",
+          "kind": "result",
+          "label": "レギュラー会員",
+          "time": ""
+        },
+        {
+          "date": "2026-09-25",
+          "kind": "general",
+          "label": "一般発売",
+          "time": "11:00"
+        },
+        {
+          "date": "2026-10-18",
+          "kind": "special",
+          "label": "U25発売",
+          "time": "10:00"
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "general",
+          "label": "制作席・注釈席追加",
+          "time": "18:00"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": "U25の実際の残席は公式で確認。通常最安は夜A席。"
+    },
+    {
+      "id": "nbs-bejart",
+      "title": "ベジャールの「くるみ割り人形」",
+      "org": "東京バレエ団／NBS",
+      "venue": "新国立劇場 オペラパレス",
+      "genre": "バレエ",
+      "start": "2027-01-10",
+      "end": "2027-01-11",
+      "url": "https://nbs-foundation.jp/act/upbringing/u25-u29.html",
+      "sourceId": "nbs",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [
+        {
+          "label": "U25",
+          "kind": "age",
+          "maxAge": 25,
+          "price": null,
+          "conditions": "25歳以下対象。価格・購入条件・在庫は公式案内へ。",
+          "studentOnly": false,
+          "ageOn": "unknown",
+          "status": "unknown"
+        }
+      ],
+      "sales": [],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "time": "13:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "18:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "12:00",
+          "status": "unknown"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "16:00",
+          "status": "unknown"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "meijiza-ikue",
+      "title": "榊原郁恵 芸能生活50周年記念公演",
+      "org": "明治座",
+      "venue": "明治座",
+      "genre": "演劇",
+      "start": "2027-01-07",
+      "end": "2027-01-24",
+      "url": "https://www.meijiza.co.jp/info/",
+      "sourceId": "meijiza",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "on_sale",
+      "statusNote": "公式案内に販売中と表示。個別回の座席在庫は未確認。",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "meijiza-stage",
+      "title": "ステージ",
+      "org": "明治座",
+      "venue": "明治座",
+      "genre": "演劇",
+      "start": "2027-01-30",
+      "end": "2027-02-07",
+      "url": "https://www.meijiza.co.jp/info/",
+      "sourceId": "meijiza",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "on_sale",
+      "statusNote": "公式案内に販売中と表示。個別回の座席在庫は未確認。",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "meijiza-sen",
+      "title": "千と千尋の神隠し",
+      "org": "明治座／東宝",
+      "venue": "明治座",
+      "genre": "演劇",
+      "start": "2027-03-15",
+      "end": "2027-05-30",
+      "url": "https://www.meijiza.co.jp/info/",
+      "sourceId": "meijiza",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2027-02-13",
+          "kind": "general",
+          "label": "一般発売",
+          "time": ""
+        }
+      ],
+      "status": "upcoming",
+      "statusNote": "",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "orb-newyear",
+      "title": "ニューイヤー・ミュージカル・コンサート 2027",
+      "org": "東急シアターオーブ",
+      "venue": "東急シアターオーブ",
+      "genre": "ミュージカル",
+      "start": "2027-01-09",
+      "end": "2027-01-11",
+      "url": "https://theatre-orb.com/lineup/27_nymc/",
+      "sourceId": "orb",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "sunshine-gavv",
+      "title": "ミュージカル「仮面ライダーガヴ」",
+      "org": "サンシャイン劇場",
+      "venue": "サンシャイン劇場",
+      "genre": "2.5次元",
+      "start": "2027-01-08",
+      "end": "2027-01-24",
+      "url": "https://sunshine-theatre.co.jp/",
+      "sourceId": "sunshine",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "brillia-isabeau",
+      "title": "イザボー",
+      "org": "東京建物 Brillia HALL",
+      "venue": "東京建物 Brillia HALL",
+      "genre": "ミュージカル",
+      "start": "2027-01-18",
+      "end": "2027-02-01",
+      "url": "https://toshima-theatre.jp/event/001375/",
+      "sourceId": "brillia",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": ""
+    },
+    {
+      "id": "kichijoji-aoi",
+      "title": "AOI／六号室",
+      "org": "吉祥寺シアター",
+      "venue": "吉祥寺シアター",
+      "genre": "演劇",
+      "start": "2027-01-08",
+      "end": "2027-01-17",
+      "url": "https://www.musashino.or.jp/k_theatre/1002050/1003231/",
+      "sourceId": "kichijoji",
+      "updated": "2027-01-01",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "status": "unknown",
+      "statusNote": "",
+      "sessions": [],
+      "note": ""
+    }
+  ],
+  "programs": [
+    {
+      "id": "nntt-u25",
+      "org": "新国立劇場",
+      "label": "U25優待",
+      "maxAge": 25,
+      "studentOnly": false,
+      "conditions": "無料登録が必要。対象公演・日程のみ。オペラS/A席5,500円、バレエ・ダンス正価の半額以下、演劇S/A席2,200〜3,300円。メール・LINE案内。 個別の優待発売はメールまたはLINEに届く限定ページから購入。一般公演ページでは購入できません。",
+      "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
+      "ageOn": "unknown",
+      "kind": "age",
+      "status": "unknown"
+    },
+    {
+      "id": "nntt-u39",
+      "org": "新国立劇場",
+      "label": "U39優待",
+      "maxAge": 39,
+      "studentOnly": false,
+      "conditions": "対象公演・日程のオペラ／演劇。無料登録が必要。価格・受付条件は公式案内へ。 個別の優待発売はメールまたはLINEに届く限定ページから購入。一般公演ページでは購入できません。",
+      "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
+      "ageOn": "unknown",
+      "kind": "age",
+      "status": "unknown"
+    },
+    {
+      "id": "nbs-u25",
+      "org": "NBS",
+      "label": "U25バレエ／U29オペラ・音楽",
+      "maxAge": 29,
+      "studentOnly": false,
+      "conditions": "バレエは25歳以下、オペラ・音楽は29歳以下。対象公演別の価格・条件は公式案内へ。",
+      "url": "https://nbs-foundation.jp/act/upbringing/u25-u29.html",
+      "ageOn": "unknown",
+      "kind": "age",
+      "status": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "id": "takarazuka",
+      "name": "宝塚歌劇 東京",
+      "url": "https://kageki.hankyu.co.jp/ticket/index.html",
+      "mode": "takarazuka",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "nntt",
+      "name": "新国立劇場",
+      "url": "https://www.nntt.jac.go.jp/performance/",
+      "mode": "nntt",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "nntt-youth",
+      "name": "新国立劇場 U25・U39",
+      "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
+      "mode": "nntt_youth",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "shiki",
+      "name": "劇団四季 公演・空席",
+      "url": "https://www.shiki.jp/stage_schedule/weekly/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "shiki-news",
+      "name": "劇団四季 発売情報",
+      "url": "https://www.shiki.jp/navi/news/",
+      "mode": "shiki",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "horipro",
+      "name": "ホリプロステージ",
+      "url": "https://horipro-stage.jp/stage/",
+      "mode": "horipro",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "toho",
+      "name": "東宝演劇",
+      "url": "https://www.toho.co.jp/stage/lineup/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "orb",
+      "name": "東急シアターオーブ",
+      "url": "https://theatre-orb.com/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "geigeki",
+      "name": "東京芸術劇場",
+      "url": "https://www.geigeki.jp/?language=ja",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "nissay",
+      "name": "日生劇場",
+      "url": "https://www.nissaytheatre.or.jp/schedule/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "meijiza",
+      "name": "明治座",
+      "url": "https://www.meijiza.co.jp/info/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "setagaya",
+      "name": "世田谷パブリックシアター",
+      "url": "https://www.setagaya-pt.jp/stage/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "brillia",
+      "name": "東京建物 Brillia HALL",
+      "url": "https://toshima-theatre.jp/event/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "sunshine",
+      "name": "サンシャイン劇場",
+      "url": "https://sunshine-theatre.co.jp/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "nbs",
+      "name": "日本舞台芸術振興会 U25/U29",
+      "url": "https://nbs-foundation.jp/act/upbringing/u25-u29.html",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "tokyoballet",
+      "name": "東京バレエ団",
+      "url": "https://thetokyoballet.com/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "kballet",
+      "name": "K-BALLET",
+      "url": "https://www.k-ballet.co.jp/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "nelke",
+      "name": "ネルケプランニング",
+      "url": "https://www.nelke.co.jp/stage/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "kichijoji",
+      "name": "吉祥寺シアター",
+      "url": "https://www.musashino.or.jp/k_theatre/1002050/1003231/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "koenji",
+      "name": "座・高円寺",
+      "url": "https://za-koenji.jp/list/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "kinokuniya",
+      "name": "紀伊國屋ホール",
+      "url": "https://www.kinokuniya.co.jp/c/store/hall.html/",
+      "mode": "structured",
+      "state": "pending",
+      "message": "初回の実巡回待ち"
+    },
+    {
+      "id": "kan-geki",
+      "name": "東京・観劇カレンダー（参照）",
+      "url": "https://kan-geki.tokyo/",
+      "mode": "link",
+      "state": "link",
+      "message": "公式リンクのみ"
+    }
+  ]
+}

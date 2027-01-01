@@ -1,0 +1,178 @@
+[
+  {
+    "id": "takarazuka",
+    "name": "宝塚歌劇 東京",
+    "url": "https://kageki.hankyu.co.jp/ticket/index.html",
+    "mode": "takarazuka",
+    "genre": "宝塚",
+    "venue": "東京宝塚劇場",
+    "detail_pattern": "/revue/\\d{4}/[^/]+/ticket_tokyo\\.html"
+  },
+  {
+    "id": "nntt",
+    "name": "新国立劇場",
+    "url": "https://www.nntt.jac.go.jp/performance/",
+    "mode": "nntt",
+    "genre": "舞台",
+    "venue": "新国立劇場",
+    "detail_pattern": "/(?:opera|ballet|play|dance)/[^/]+/(?:index\\.html)?$"
+  },
+  {
+    "id": "nntt-youth",
+    "name": "新国立劇場 U25・U39",
+    "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
+    "mode": "nntt_youth",
+    "genre": "舞台"
+  },
+  {
+    "id": "shiki",
+    "name": "劇団四季 公演・空席",
+    "url": "https://www.shiki.jp/stage_schedule/weekly/",
+    "mode": "structured",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "shiki-news",
+    "name": "劇団四季 発売情報",
+    "url": "https://www.shiki.jp/navi/news/",
+    "mode": "shiki",
+    "genre": "ミュージカル",
+    "detail_pattern": "/navi/(?:news|info)/renewinfo/\\d+\\.html",
+    "extra_urls": [
+      "https://www.shiki.jp/navi/news/renewinfo/038111.html",
+      "https://www.shiki.jp/navi/info/renewinfo/038190.html"
+    ]
+  },
+  {
+    "id": "horipro",
+    "name": "ホリプロステージ",
+    "url": "https://horipro-stage.jp/stage/",
+    "mode": "horipro",
+    "genre": "ミュージカル",
+    "detail_pattern": "/(?:stage/[^/]+|news/[^/]+_ticket)/?$"
+  },
+  {
+    "id": "toho",
+    "name": "東宝演劇",
+    "url": "https://www.toho.co.jp/stage/lineup/",
+    "mode": "structured",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "orb",
+    "name": "東急シアターオーブ",
+    "url": "https://theatre-orb.com/",
+    "mode": "structured",
+    "genre": "ミュージカル",
+    "venue": "東急シアターオーブ",
+    "detail_pattern": "/lineup/[^/]+/?$"
+  },
+  {
+    "id": "geigeki",
+    "name": "東京芸術劇場",
+    "url": "https://www.geigeki.jp/?language=ja",
+    "mode": "structured",
+    "genre": "舞台",
+    "venue": "東京芸術劇場"
+  },
+  {
+    "id": "nissay",
+    "name": "日生劇場",
+    "url": "https://www.nissaytheatre.or.jp/schedule/",
+    "mode": "structured",
+    "genre": "舞台",
+    "venue": "日生劇場"
+  },
+  {
+    "id": "meijiza",
+    "name": "明治座",
+    "url": "https://www.meijiza.co.jp/info/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "明治座"
+  },
+  {
+    "id": "setagaya",
+    "name": "世田谷パブリックシアター",
+    "url": "https://www.setagaya-pt.jp/stage/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "世田谷パブリックシアター"
+  },
+  {
+    "id": "brillia",
+    "name": "東京建物 Brillia HALL",
+    "url": "https://toshima-theatre.jp/event/",
+    "mode": "structured",
+    "genre": "舞台",
+    "venue": "東京建物 Brillia HALL",
+    "detail_pattern": "/event/\\d+/?$"
+  },
+  {
+    "id": "sunshine",
+    "name": "サンシャイン劇場",
+    "url": "https://sunshine-theatre.co.jp/",
+    "mode": "structured",
+    "genre": "舞台",
+    "venue": "サンシャイン劇場"
+  },
+  {
+    "id": "nbs",
+    "name": "日本舞台芸術振興会 U25/U29",
+    "url": "https://nbs-foundation.jp/act/upbringing/u25-u29.html",
+    "mode": "structured",
+    "genre": "バレエ"
+  },
+  {
+    "id": "tokyoballet",
+    "name": "東京バレエ団",
+    "url": "https://thetokyoballet.com/",
+    "mode": "structured",
+    "genre": "バレエ"
+  },
+  {
+    "id": "kballet",
+    "name": "K-BALLET",
+    "url": "https://www.k-ballet.co.jp/",
+    "mode": "structured",
+    "genre": "バレエ"
+  },
+  {
+    "id": "nelke",
+    "name": "ネルケプランニング",
+    "url": "https://www.nelke.co.jp/stage/",
+    "mode": "structured",
+    "genre": "2.5次元"
+  },
+  {
+    "id": "kichijoji",
+    "name": "吉祥寺シアター",
+    "url": "https://www.musashino.or.jp/k_theatre/1002050/1003231/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "吉祥寺シアター"
+  },
+  {
+    "id": "koenji",
+    "name": "座・高円寺",
+    "url": "https://za-koenji.jp/list/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "座・高円寺"
+  },
+  {
+    "id": "kinokuniya",
+    "name": "紀伊國屋ホール",
+    "url": "https://www.kinokuniya.co.jp/c/store/hall.html/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "紀伊國屋ホール"
+  },
+  {
+    "id": "kan-geki",
+    "name": "東京・観劇カレンダー（参照）",
+    "url": "https://kan-geki.tokyo/",
+    "mode": "link",
+    "genre": "舞台"
+  }
+]
