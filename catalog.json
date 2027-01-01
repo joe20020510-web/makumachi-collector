@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T10:00:00+09:00",
-  "origin": "初版収録・公式案内に基づく（自動巡回前）",
+  "generatedAt": "2027-01-01T11:27:50+09:00",
+  "origin": "自動巡回結果（取得失敗は既存情報保持）",
   "events": [
     {
       "id": "takarazuka-elisabeth",
-      "title": "エリザベート－愛と死の輪舞－",
-      "org": "宝塚歌劇",
+      "title": "エリザベート-愛と死の輪舞(ロンド)-",
+      "org": "宝塚歌劇 東京",
       "venue": "東京宝塚劇場",
       "genre": "宝塚",
       "start": "2026-12-19",
       "end": "2027-02-07",
       "url": "https://kageki.hankyu.co.jp/revue/2026/elisabeth/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01",
+      "updated": "2027-01-01T11:26:10+09:00",
       "price": null,
       "offers": [
         {
@@ -28,23 +28,102 @@
           "url": "https://kageki.hankyu.co.jp/sp/news/20261114_001.html"
         }
       ],
-      "sales": [],
-      "status": "soldout",
-      "statusNote": "公式Webチケットの一般前売取扱分終了（2026-11-14告知）。リセールは別。",
+      "sales": [
+        {
+          "kind": "lottery_start",
+          "date": "2026-10-10",
+          "time": "10:00",
+          "label": "宝塚友の会 第1抽選方式"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-10-11",
+          "time": "23:00",
+          "label": "宝塚友の会 第1抽選方式"
+        },
+        {
+          "kind": "result",
+          "date": "2026-10-14",
+          "time": "10:00",
+          "label": "宝塚友の会 第1抽選方式"
+        },
+        {
+          "kind": "lottery_start",
+          "date": "2026-10-16",
+          "time": "10:00",
+          "label": "宝塚友の会 第2抽選方式"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-10-17",
+          "time": "23:00",
+          "label": "宝塚友の会 第2抽選方式"
+        },
+        {
+          "kind": "result",
+          "date": "2026-10-20",
+          "time": "10:00",
+          "label": "宝塚友の会 第2抽選方式"
+        },
+        {
+          "kind": "lottery_start",
+          "date": "2026-10-21",
+          "time": "10:00",
+          "label": "宝塚友の会 第3抽選方式"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-10-31",
+          "time": "23:00",
+          "label": "宝塚友の会 第3抽選方式"
+        },
+        {
+          "kind": "result",
+          "date": "2026-11-03",
+          "time": "10:00",
+          "label": "宝塚友の会 第3抽選方式"
+        },
+        {
+          "kind": "lottery_start",
+          "date": "2026-11-06",
+          "time": "10:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-11-07",
+          "time": "23:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
+        },
+        {
+          "kind": "result",
+          "date": "2026-11-10",
+          "time": "10:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
+        },
+        {
+          "kind": "general",
+          "date": "2026-11-15",
+          "time": "",
+          "label": "一般前売"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
       "sessions": [],
       "note": "公式Webチケットの完売告知：2026-11-14。"
     },
     {
       "id": "takarazuka-tenkyuu",
-      "title": "天穹のアルテミス／Belle Époque",
-      "org": "宝塚歌劇",
+      "title": "天穹のアルテミス／Belle Époque(ベル エポック)",
+      "org": "宝塚歌劇 東京",
       "venue": "東京宝塚劇場",
       "genre": "宝塚",
       "start": "2027-02-13",
       "end": "2027-03-28",
       "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01",
+      "updated": "2027-01-01T11:26:10+09:00",
       "price": 3500,
       "offers": [
         {
@@ -66,10 +145,22 @@
           "time": "10:00"
         },
         {
+          "kind": "lottery_start",
+          "date": "2026-12-05",
+          "time": "10:00",
+          "label": "宝塚友の会 第1抽選方式"
+        },
+        {
           "date": "2026-12-06",
           "kind": "lottery_end",
           "label": "友の会 第1抽選",
           "time": "23:00"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-12-06",
+          "time": "23:00",
+          "label": "宝塚友の会 第1抽選方式"
         },
         {
           "date": "2026-12-09",
@@ -78,10 +169,22 @@
           "time": "10:00"
         },
         {
+          "kind": "result",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "label": "宝塚友の会 第1抽選方式"
+        },
+        {
           "date": "2026-12-11",
           "kind": "lottery_start",
           "label": "友の会 第2抽選",
           "time": "10:00"
+        },
+        {
+          "kind": "lottery_start",
+          "date": "2026-12-11",
+          "time": "10:00",
+          "label": "宝塚友の会 第2抽選方式"
         },
         {
           "date": "2026-12-12",
@@ -90,10 +193,22 @@
           "time": "23:00"
         },
         {
+          "kind": "lottery_end",
+          "date": "2026-12-12",
+          "time": "23:00",
+          "label": "宝塚友の会 第2抽選方式"
+        },
+        {
           "date": "2026-12-15",
           "kind": "result",
           "label": "友の会 第2抽選",
           "time": "10:00"
+        },
+        {
+          "kind": "result",
+          "date": "2026-12-15",
+          "time": "10:00",
+          "label": "宝塚友の会 第2抽選方式"
         },
         {
           "date": "2026-12-16",
@@ -102,10 +217,22 @@
           "time": "10:00"
         },
         {
+          "kind": "lottery_start",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "label": "宝塚友の会 第3抽選方式"
+        },
+        {
           "date": "2026-12-17",
           "kind": "lottery_end",
           "label": "友の会 第3抽選",
           "time": "23:00"
+        },
+        {
+          "kind": "lottery_end",
+          "date": "2026-12-17",
+          "time": "23:00",
+          "label": "宝塚友の会 第3抽選方式"
         },
         {
           "date": "2026-12-20",
@@ -114,10 +241,22 @@
           "time": "10:00"
         },
         {
+          "kind": "result",
+          "date": "2026-12-20",
+          "time": "10:00",
+          "label": "宝塚友の会 第3抽選方式"
+        },
+        {
           "date": "2026-12-22",
           "kind": "lottery_start",
           "label": "共通ID＋抽選",
           "time": "10:00"
+        },
+        {
+          "kind": "lottery_start",
+          "date": "2026-12-22",
+          "time": "10:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
         },
         {
           "date": "2026-12-23",
@@ -126,16 +265,28 @@
           "time": "23:00"
         },
         {
+          "kind": "lottery_end",
+          "date": "2026-12-23",
+          "time": "23:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
+        },
+        {
           "date": "2026-12-26",
           "kind": "result",
           "label": "共通ID＋抽選",
           "time": "10:00"
         },
         {
-          "date": "2027-01-17",
+          "kind": "result",
+          "date": "2026-12-26",
+          "time": "10:00",
+          "label": "宝塚歌劇共通ID+(プラス) 抽選方式"
+        },
+        {
           "kind": "general",
-          "label": "一般前売",
-          "time": "10:00"
+          "date": "2027-01-17",
+          "time": "",
+          "label": "一般前売"
         },
         {
           "date": "2027-01-20",
@@ -151,7 +302,7 @@
     },
     {
       "id": "nntt-nutcracker",
-      "title": "くるみ割り人形",
+      "title": "くるみ割り人形The Nutcracker",
       "org": "新国立劇場",
       "venue": "新国立劇場 オペラパレス",
       "genre": "バレエ",
@@ -159,7 +310,7 @@
       "end": "2027-01-03",
       "url": "https://www.nntt.jac.go.jp/ballet/nutcracker/index.html",
       "sourceId": "nntt",
-      "updated": "2027-01-01",
+      "updated": "2027-01-01T11:26:15+09:00",
       "price": null,
       "offers": [],
       "sales": [
@@ -168,6 +319,12 @@
           "kind": "presale",
           "label": "会員先行開始",
           "time": ""
+        },
+        {
+          "date": "2026-10-03",
+          "kind": "presale",
+          "label": "会員先行",
+          "time": "10:00"
         },
         {
           "date": "2026-10-12",
@@ -179,7 +336,7 @@
           "date": "2026-10-18",
           "kind": "general",
           "label": "一般発売",
-          "time": ""
+          "time": "10:00"
         }
       ],
       "status": "unknown",
@@ -206,7 +363,7 @@
           "status": "unknown"
         }
       ],
-      "note": "1月公演日を収録。U25対象日・販売状況は劇場の案内で確認。"
+      "note": "U25/U39の対象公演・対象回は優待案内で要確認"
     },
     {
       "id": "shiki-lion",
@@ -323,24 +480,17 @@
       "offers": [],
       "sales": [
         {
-          "date": "2027-01-24",
-          "kind": "presale",
-          "label": "四季の会先行",
-          "time": "",
-          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
-        },
-        {
-          "date": "2027-01-31",
-          "kind": "general",
-          "label": "一般発売",
-          "time": "",
-          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
-        },
-        {
           "date": "2026-12-23",
           "kind": "lottery_start",
           "label": "四季の会フルコース事前抽選",
           "time": "10:00",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "lottery_start",
+          "time": "10:00",
+          "label": "事前抽選",
           "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
         },
         {
@@ -351,11 +501,39 @@
           "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
         },
         {
+          "date": "2027-01-13",
+          "kind": "lottery_end",
+          "time": "18:00",
+          "label": "事前抽選",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
           "date": "2027-01-21",
           "kind": "result",
           "label": "事前抽選結果（この日まで）",
           "time": "",
           "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
+          "date": "2027-01-21",
+          "kind": "result",
+          "time": "",
+          "label": "抽選結果（公式案内）",
+          "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html"
+        },
+        {
+          "date": "2027-01-24",
+          "kind": "presale",
+          "time": "",
+          "label": "四季の会先行",
+          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
+        },
+        {
+          "date": "2027-01-31",
+          "kind": "general",
+          "label": "一般発売",
+          "time": "",
+          "url": "https://www.shiki.jp/navi/info/renewinfo/038190.html"
         }
       ],
       "status": "upcoming",
@@ -651,7 +829,8 @@
       "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
       "ageOn": "unknown",
       "kind": "age",
-      "status": "unknown"
+      "status": "unknown",
+      "updated": "2027-01-01T11:26:17+09:00"
     },
     {
       "id": "nntt-u39",
@@ -663,7 +842,8 @@
       "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
       "ageOn": "unknown",
       "kind": "age",
-      "status": "unknown"
+      "status": "unknown",
+      "updated": "2027-01-01T11:26:17+09:00"
     },
     {
       "id": "nbs-u25",
@@ -684,168 +864,210 @@
       "name": "宝塚歌劇 東京",
       "url": "https://kageki.hankyu.co.jp/ticket/index.html",
       "mode": "takarazuka",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "ok",
+      "message": "2件の明示情報を抽出",
+      "checked": "2027-01-01T11:26:10+09:00",
+      "count": 2
     },
     {
       "id": "nntt",
       "name": "新国立劇場",
       "url": "https://www.nntt.jac.go.jp/performance/",
       "mode": "nntt",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "ok",
+      "message": "1件の明示情報を抽出",
+      "checked": "2027-01-01T11:26:15+09:00",
+      "count": 1
     },
     {
       "id": "nntt-youth",
       "name": "新国立劇場 U25・U39",
       "url": "https://www.nntt.jac.go.jp/ticket/youth-members/index.html",
       "mode": "nntt_youth",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "ok",
+      "message": "2件の明示情報を抽出",
+      "checked": "2027-01-01T11:26:17+09:00",
+      "count": 2
     },
     {
       "id": "shiki",
       "name": "劇団四季 公演・空席",
       "url": "https://www.shiki.jp/stage_schedule/weekly/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:26:19+09:00",
+      "count": 0
     },
     {
       "id": "shiki-news",
       "name": "劇団四季 発売情報",
       "url": "https://www.shiki.jp/navi/news/",
       "mode": "shiki",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "ok",
+      "message": "2件の明示情報を抽出",
+      "checked": "2027-01-01T11:26:29+09:00",
+      "count": 2
     },
     {
       "id": "horipro",
       "name": "ホリプロステージ",
       "url": "https://horipro-stage.jp/stage/",
       "mode": "horipro",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:26:49+09:00",
+      "count": 0
     },
     {
       "id": "toho",
       "name": "東宝演劇",
       "url": "https://www.toho.co.jp/stage/lineup/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:26:52+09:00",
+      "count": 0
     },
     {
       "id": "orb",
       "name": "東急シアターオーブ",
       "url": "https://theatre-orb.com/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:05+09:00",
+      "count": 0
     },
     {
       "id": "geigeki",
       "name": "東京芸術劇場",
       "url": "https://www.geigeki.jp/?language=ja",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:08+09:00",
+      "count": 0
     },
     {
       "id": "nissay",
       "name": "日生劇場",
       "url": "https://www.nissaytheatre.or.jp/schedule/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:11+09:00",
+      "count": 0
     },
     {
       "id": "meijiza",
       "name": "明治座",
       "url": "https://www.meijiza.co.jp/info/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:14+09:00",
+      "count": 0
     },
     {
       "id": "setagaya",
       "name": "世田谷パブリックシアター",
       "url": "https://www.setagaya-pt.jp/stage/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "blocked",
+      "message": "robots.txt の許可を確認できません",
+      "checked": "2027-01-01T11:27:15+09:00",
+      "count": 0
     },
     {
       "id": "brillia",
       "name": "東京建物 Brillia HALL",
       "url": "https://toshima-theatre.jp/event/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:26+09:00",
+      "count": 0
     },
     {
       "id": "sunshine",
       "name": "サンシャイン劇場",
       "url": "https://sunshine-theatre.co.jp/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:29+09:00",
+      "count": 0
     },
     {
       "id": "nbs",
       "name": "日本舞台芸術振興会 U25/U29",
       "url": "https://nbs-foundation.jp/act/upbringing/u25-u29.html",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:32+09:00",
+      "count": 0
     },
     {
       "id": "tokyoballet",
       "name": "東京バレエ団",
       "url": "https://thetokyoballet.com/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:35+09:00",
+      "count": 0
     },
     {
       "id": "kballet",
       "name": "K-BALLET",
       "url": "https://www.k-ballet.co.jp/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:38+09:00",
+      "count": 0
     },
     {
       "id": "nelke",
       "name": "ネルケプランニング",
       "url": "https://www.nelke.co.jp/stage/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:41+09:00",
+      "count": 0
     },
     {
       "id": "kichijoji",
       "name": "吉祥寺シアター",
       "url": "https://www.musashino.or.jp/k_theatre/1002050/1003231/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:44+09:00",
+      "count": 0
     },
     {
       "id": "koenji",
       "name": "座・高円寺",
       "url": "https://za-koenji.jp/list/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:47+09:00",
+      "count": 0
     },
     {
       "id": "kinokuniya",
       "name": "紀伊國屋ホール",
       "url": "https://www.kinokuniya.co.jp/c/store/hall.html/",
       "mode": "structured",
-      "state": "pending",
-      "message": "初回の実巡回待ち"
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T11:27:50+09:00",
+      "count": 0
     },
     {
       "id": "kan-geki",
@@ -853,7 +1075,9 @@
       "url": "https://kan-geki.tokyo/",
       "mode": "link",
       "state": "link",
-      "message": "公式リンクのみ"
+      "message": "公式リンクのみ。自動抽出対象外。",
+      "checked": "2027-01-01T11:27:50+09:00",
+      "count": 0
     }
   ]
 }
