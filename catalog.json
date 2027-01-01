@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T12:56:47+09:00",
+  "generatedAt": "2027-01-01T13:16:48+09:00",
   "origin": "自動巡回結果（取得失敗は既存情報保持）",
   "events": [
     {
@@ -13,7 +13,7 @@
       "end": "2027-02-07",
       "url": "https://kageki.hankyu.co.jp/revue/2026/elisabeth/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01T12:55:07+09:00",
+      "updated": "2027-01-01T13:11:52+09:00",
       "price": null,
       "offers": [
         {
@@ -123,7 +123,7 @@
       "end": "2027-03-28",
       "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01T12:55:07+09:00",
+      "updated": "2027-01-01T13:11:52+09:00",
       "price": 3500,
       "offers": [
         {
@@ -310,7 +310,7 @@
       "end": "2027-01-03",
       "url": "https://www.nntt.jac.go.jp/ballet/nutcracker/index.html",
       "sourceId": "nntt",
-      "updated": "2027-01-01T12:55:12+09:00",
+      "updated": "2027-01-01T13:11:58+09:00",
       "price": null,
       "offers": [],
       "sales": [
@@ -623,7 +623,215 @@
       ],
       "status": "unknown",
       "statusNote": "",
-      "sessions": [],
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "18:00",
+          "status": "soldout",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-27",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-27",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-28",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "13:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "18:00",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "12:30",
+          "status": "on_sale",
+          "updated": "2027-01-01T13:13:52+09:00",
+          "url": "https://eplus.jp/sf/detail/3777090001",
+          "channel": "イープラス 一般発売",
+          "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
+        }
+      ],
       "note": "U25の実際の残席は公式で確認。通常最安は夜A席。"
     },
     {
@@ -816,6 +1024,1144 @@
       "statusNote": "",
       "sessions": [],
       "note": ""
+    },
+    {
+      "id": "lawson-play-f56bb3ce8b52cb66e1be",
+      "title": "東京グランド花月",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "品川プリンス ステラボール",
+      "genre": "演劇",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-11-14",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-b19df86e136394d05b8d",
+      "title": "劇団四季『ライオンキング』",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "有明四季劇場",
+      "genre": "演劇",
+      "start": "2027-01-01",
+      "end": "2027-06-30",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-10-03",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-06-28",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-06-30",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-acd56986fb5a37a708fe",
+      "title": "新春お笑いライブ2027 in東京ソラマチ ~初笑いはソラマチで~",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "東京ソラマチR 5階 スペース634",
+      "genre": "演劇",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-12-05",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-351dcdcc1cbe4874189a",
+      "title": "劇団四季『ロボット・イン・ザ・ガーデン』",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "自由劇場",
+      "genre": "演劇",
+      "start": "2027-01-01",
+      "end": "2027-02-12",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-07-25",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-02-10",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-02-12",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-9846007a8d60373b4949",
+      "title": "劇団四季『アナと雪の女王』",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "JR東日本四季劇場[春]",
+      "genre": "演劇",
+      "start": "2027-01-01",
+      "end": "2027-01-16",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-05-23",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "13:00",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-16",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-08",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-371a006e82ff8f4c3ffa",
+      "title": "新春 パレス寄席",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "パレスホテル東京",
+      "genre": "演劇",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-11-02",
+          "time": "15:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+          "channel": "ローチケ",
+          "statusNote": "上演日確認済み。開演時刻・回別残席未確認"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-7069d19fef65f63904dc",
+      "title": "壽初春大歌舞伎",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "歌舞伎座",
+      "genre": "演劇",
+      "start": "2027-01-02",
+      "end": "2027-01-26",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-12-14",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-26",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-fb5ce1ea651c3054ebad",
+      "title": "新春浅草歌舞伎",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "浅草公会堂",
+      "genre": "演劇",
+      "start": "2027-01-02",
+      "end": "2027-01-26",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-11-21",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-26",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-5a5f69d3f98995567eaa",
+      "title": "Naoto Kaiho Concert 『ever after』",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "シアタークリエ",
+      "genre": "演劇",
+      "start": "2027-01-03",
+      "end": "2027-01-05",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-11-25",
+          "time": "11:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "22:00",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-05",
+          "status": "soldout",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-ce59fc707e7a5eb4f6cf",
+      "title": "美少女戦士セーラームーン -Shining Theater Shinagawa Tokyo-",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "品川プリンスホテル Club eX",
+      "genre": "演劇",
+      "start": "2027-01-03",
+      "end": "2027-01-31",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-11-08",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "19:30",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-31",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-9edaed3b232fba66a608",
+      "title": "LIVE CINEMA SHOW ゲキ×シネ上映会",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "I’M A SHOW",
+      "genre": "演劇",
+      "start": "2027-01-03",
+      "end": "2027-01-07",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-12-04",
+          "time": "18:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "23:59",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-07",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "lawson-play-0a21eddf6e2101fe4445",
+      "title": "初春まっぴるま 西新井寄席 柳家喬太郎・柳家三三・春風亭一花 三人会",
+      "org": "ローチケ 東京演劇・ステージ",
+      "venue": "ギャラクシティ西新井文化ホール",
+      "genre": "演劇",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "sourceId": "lawson-play",
+      "updated": "2027-01-01T13:14:29+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [
+        {
+          "date": "2026-10-06",
+          "time": "10:00",
+          "kind": "general",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "13:00",
+          "kind": "general_end",
+          "label": "ローチケ一般発売",
+          "channel": "ローチケ",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+          "channel": "ローチケ",
+          "statusNote": "上演日確認済み。開演時刻・回別残席未確認"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:29+09:00",
+      "listings": [
+        {
+          "start": "2027-01-04",
+          "end": "2027-01-04",
+          "status": "on_sale",
+          "channel": "ローチケ",
+          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
+        }
+      ]
+    },
+    {
+      "id": "green-boxinbox-426b669982d469112071",
+      "title": "ミュージカル『パンドラ・パイソン・パディントン』",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-01-09",
+      "end": "2027-01-11",
+      "url": "https://theater-green.com/events/detail/8762/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "14:00",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "18:00",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "14:00",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "18:00",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "12:30",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "16:30",
+          "status": "unknown",
+          "updated": "2027-01-01T13:14:34.749644+09:00",
+          "url": "https://theater-green.com/events/detail/8762/",
+          "channel": "劇場公式",
+          "statusNote": "上演日時確認済み、残席未確認"
+        }
+      ],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-4eb93292e4a220397014",
+      "title": "【GREEN FESTA 2027+ 参加作品】『それから、それから』/『ロング・タイム・ノー・シー』",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-01-13",
+      "end": "2027-01-17",
+      "url": "https://theater-green.com/events/detail/8622/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-4dc61cbb7f525cc0c157",
+      "title": "【GREEN FESTA 2027+ 参加作品】 『どっかこっか』/『日陰に輝く』",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "url": "https://theater-green.com/events/detail/8640/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-9d41f2d909c2f923eb7a",
+      "title": "【GREEN FESTA 2027+ 参加作品】THEATRE MOMENTS レパートリー公演2027 『#マクベス』/『遺すモノ~楢山節考より~』",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-02-03",
+      "end": "2027-02-07",
+      "url": "https://theater-green.com/events/detail/8626/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-91c150a400dcdf8ec35a",
+      "title": "【GREEN FESTA 2027+ 参加作品】Let’sビンボー!",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-02-10",
+      "end": "2027-02-14",
+      "url": "https://theater-green.com/events/detail/8607/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-4af7f4f8479b84f0cac0",
+      "title": "【GREEN FESTA 2027+ 参加作品】fall - 芥川龍之介「河童」より- / connexion -芥川龍之介「蜘蛛の糸」より-",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "url": "https://theater-green.com/events/detail/8603/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-boxinbox-fc3c2d9a2b190cf706a3",
+      "title": "【GREEN FESTA 2027+ 参加作品】ユグドラ",
+      "org": "シアターグリーン BOX in BOX THEATER",
+      "venue": "シアターグリーン BOX in BOX THEATER",
+      "genre": "演劇",
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "url": "https://theater-green.com/events/detail/8611/",
+      "sourceId": "green-boxinbox",
+      "updated": "2027-01-01T13:14:46+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:14:46+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-33179d8500e48a2d3d4a",
+      "title": "【GREEN FESTA 2027+ 特別参加作品】第36回新春本公演『火消哀歌』(ひけしあいか)",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-03",
+      "end": "2027-01-10",
+      "url": "https://theater-green.com/events/detail/8653/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-7a857c18ec0aabcc0bed",
+      "title": "【GREEN FESTA 2027+ 参加作品】日本三文オペラ",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-13",
+      "end": "2027-01-17",
+      "url": "https://theater-green.com/events/detail/8573/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-4ad3972fdb16322c3cfb",
+      "title": "【GREEN FESTA 2027+ 参加作品】グッバイ・マイ・ライフ2027",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-20",
+      "end": "2027-01-24",
+      "url": "https://theater-green.com/events/detail/8614/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-4794259c779aaa1a709b",
+      "title": "【GREEN FESTA 2027+ 参加作品】陋屋の縛し女 (ロウオクノシバシメ)",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "url": "https://theater-green.com/events/detail/8576/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-b55713a5d23017893676",
+      "title": "【GREEN FESTA 2027+ 参加作品】『白百合恋獄 -しらゆりれんごく-』",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-03",
+      "end": "2027-02-07",
+      "url": "https://theater-green.com/events/detail/8649/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-33c750bee703511f7aeb",
+      "title": "【GREEN FESTA 2027+ 参加作品】『HAMLET-ハムレット-』",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-09",
+      "end": "2027-02-14",
+      "url": "https://theater-green.com/events/detail/8636/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-fa8f55c4371f93ed627c",
+      "title": "【GREEN FESTA 2027+ 特別参加作品】『新訳真田十勇士』",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-17",
+      "end": "2027-02-21",
+      "url": "https://theater-green.com/events/detail/8655/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-bigtree-e0eaa040e52211c7f5ea",
+      "title": "【GREEN FESTA 2027+ 参加作品】是非に及ばず",
+      "org": "シアターグリーン BIG TREE THEATER",
+      "venue": "シアターグリーン BIG TREE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-24",
+      "end": "2027-02-28",
+      "url": "https://theater-green.com/events/detail/8651/",
+      "sourceId": "green-bigtree",
+      "updated": "2027-01-01T13:15:04+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:04+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-956f83100772f4d73003",
+      "title": "【GREEN FESTA 2027+ 参加作品】『次回作』という次回作",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "url": "https://theater-green.com/events/detail/8609/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-f37d2c43c6353a3fda33",
+      "title": "【GREEN FESTA 2027+ 参加作品】 国産本マグロ式「新選組」",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "url": "https://theater-green.com/events/detail/8597/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-cf833d5319c19b948f94",
+      "title": "【GREEN FESTA 2027+ 参加作品】1月の桜とウソとホント",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-21",
+      "end": "2027-01-25",
+      "url": "https://theater-green.com/events/detail/8581/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-dd93dc2d208484d392fc",
+      "title": "【GREEN FESTA 2027+ 参加作品】また、明日",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-01-28",
+      "end": "2027-02-01",
+      "url": "https://theater-green.com/events/detail/8579/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-ac3dc237eb6b3ae53681",
+      "title": "【GREEN FESTA 2027+ 参加作品】PRETTY MESS",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-04",
+      "end": "2027-02-08",
+      "url": "https://theater-green.com/events/detail/8630/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-6165fbba45c58a02a18a",
+      "title": "【GREEN FESTA 2027+ 参加作品】魂のかけら",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-11",
+      "end": "2027-02-15",
+      "url": "https://theater-green.com/events/detail/8647/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-80e8453b572dd3d9b300",
+      "title": "【GREEN FESTA 2027+ 参加作品】『金柑』",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-18",
+      "end": "2027-02-22",
+      "url": "https://theater-green.com/events/detail/8632/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
+    },
+    {
+      "id": "green-base-74cce74f15a0d39bdca2",
+      "title": "【GREEN FESTA 2027+ 参加作品】『ファラリスの唇』",
+      "org": "シアターグリーン BASE THEATER",
+      "venue": "シアターグリーン BASE THEATER",
+      "genre": "演劇",
+      "start": "2027-02-26",
+      "end": "2027-03-01",
+      "url": "https://theater-green.com/events/detail/8618/",
+      "sourceId": "green-base",
+      "updated": "2027-01-01T13:15:22+09:00",
+      "price": null,
+      "offers": [],
+      "sales": [],
+      "sessions": [],
+      "status": "unknown",
+      "statusNote": "",
+      "note": "公演日・販売状況は公開掲載の範囲。期間内の休演日は個別確認。",
+      "firstSeen": "2027-01-01T13:15:22+09:00",
+      "listings": []
     }
   ],
   "programs": [
@@ -830,7 +2176,7 @@
       "ageOn": "unknown",
       "kind": "age",
       "status": "unknown",
-      "updated": "2027-01-01T12:55:13+09:00"
+      "updated": "2027-01-01T13:11:59+09:00"
     },
     {
       "id": "nntt-u39",
@@ -843,7 +2189,7 @@
       "ageOn": "unknown",
       "kind": "age",
       "status": "unknown",
-      "updated": "2027-01-01T12:55:13+09:00"
+      "updated": "2027-01-01T13:11:59+09:00"
     },
     {
       "id": "nbs-u25",
@@ -866,7 +2212,7 @@
       "mode": "takarazuka",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T12:55:07+09:00",
+      "checked": "2027-01-01T13:11:52+09:00",
       "count": 2
     },
     {
@@ -876,7 +2222,7 @@
       "mode": "nntt",
       "state": "ok",
       "message": "1件の明示情報を抽出",
-      "checked": "2027-01-01T12:55:12+09:00",
+      "checked": "2027-01-01T13:11:58+09:00",
       "count": 1
     },
     {
@@ -886,7 +2232,7 @@
       "mode": "nntt_youth",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T12:55:13+09:00",
+      "checked": "2027-01-01T13:11:59+09:00",
       "count": 2
     },
     {
@@ -896,7 +2242,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:55:16+09:00",
+      "checked": "2027-01-01T13:12:01+09:00",
       "count": 0
     },
     {
@@ -906,7 +2252,7 @@
       "mode": "shiki",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T12:55:26+09:00",
+      "checked": "2027-01-01T13:12:11+09:00",
       "count": 2
     },
     {
@@ -916,7 +2262,7 @@
       "mode": "horipro",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:55:45+09:00",
+      "checked": "2027-01-01T13:12:41+09:00",
       "count": 0
     },
     {
@@ -926,7 +2272,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:55:49+09:00",
+      "checked": "2027-01-01T13:12:44+09:00",
       "count": 0
     },
     {
@@ -936,7 +2282,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:02+09:00",
+      "checked": "2027-01-01T13:12:57+09:00",
       "count": 0
     },
     {
@@ -946,7 +2292,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:05+09:00",
+      "checked": "2027-01-01T13:13:00+09:00",
       "count": 0
     },
     {
@@ -956,7 +2302,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:08+09:00",
+      "checked": "2027-01-01T13:13:03+09:00",
       "count": 0
     },
     {
@@ -966,7 +2312,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:11+09:00",
+      "checked": "2027-01-01T13:13:06+09:00",
       "count": 0
     },
     {
@@ -976,7 +2322,7 @@
       "mode": "structured",
       "state": "blocked",
       "message": "robots.txt の許可を確認できません",
-      "checked": "2027-01-01T12:56:12+09:00",
+      "checked": "2027-01-01T13:13:07+09:00",
       "count": 0
     },
     {
@@ -986,7 +2332,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:23+09:00",
+      "checked": "2027-01-01T13:13:17+09:00",
       "count": 0
     },
     {
@@ -996,7 +2342,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:26+09:00",
+      "checked": "2027-01-01T13:13:20+09:00",
       "count": 0
     },
     {
@@ -1006,7 +2352,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:29+09:00",
+      "checked": "2027-01-01T13:13:23+09:00",
       "count": 0
     },
     {
@@ -1016,7 +2362,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:33+09:00",
+      "checked": "2027-01-01T13:13:26+09:00",
       "count": 0
     },
     {
@@ -1026,7 +2372,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:36+09:00",
+      "checked": "2027-01-01T13:13:29+09:00",
       "count": 0
     },
     {
@@ -1036,7 +2382,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:38+09:00",
+      "checked": "2027-01-01T13:13:31+09:00",
       "count": 0
     },
     {
@@ -1046,7 +2392,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:41+09:00",
+      "checked": "2027-01-01T13:13:34+09:00",
       "count": 0
     },
     {
@@ -1056,7 +2402,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:44+09:00",
+      "checked": "2027-01-01T13:13:37+09:00",
       "count": 0
     },
     {
@@ -1066,7 +2412,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T12:56:47+09:00",
+      "checked": "2027-01-01T13:13:40+09:00",
       "count": 0
     },
     {
@@ -1076,8 +2422,294 @@
       "mode": "link",
       "state": "link",
       "message": "公式リンクのみ。自動抽出対象外。",
-      "checked": "2027-01-01T12:56:47+09:00",
+      "checked": "2027-01-01T13:13:40+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-shiki-lion",
+      "name": "劇団四季 ライオンキング 残席",
+      "url": "https://www.shiki.jp/applause/lionking/ticket_schedule/",
+      "mode": "shiki_inventory",
+      "state": "no_data",
+      "message": "作品名・東京・残席表示を確認できません",
+      "checked": "2027-01-01T13:13:41+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-shiki-aladdin",
+      "name": "劇団四季 アラジン 残席",
+      "url": "https://www.shiki.jp/applause/aladdin/ticket_schedule/",
+      "mode": "shiki_inventory",
+      "state": "no_data",
+      "message": "作品名・東京・残席表示を確認できません",
+      "checked": "2027-01-01T13:13:43+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-shiki-frozen",
+      "name": "劇団四季 アナと雪の女王 残席",
+      "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4023&rid=0084",
+      "mode": "shiki_inventory",
+      "state": "no_data",
+      "message": "個別回の明示的な残席・受付情報を確認できません",
+      "checked": "2027-01-01T13:13:45+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-shiki-bttf",
+      "name": "劇団四季 バック・トゥ・ザ・フューチャー 残席",
+      "url": "https://www.shiki.jp/applause/backtothefuture/ticket_schedule/",
+      "mode": "shiki_inventory",
+      "state": "no_data",
+      "message": "作品名・東京・残席表示を確認できません",
+      "checked": "2027-01-01T13:13:47+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-shiki-robot",
+      "name": "劇団四季 ロボット・イン・ザ・ガーデン 残席",
+      "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4008&rid=0085",
+      "mode": "shiki_inventory",
+      "state": "no_data",
+      "message": "個別回の明示的な残席・受付情報を確認できません",
+      "checked": "2027-01-01T13:13:49+09:00",
+      "count": 0
+    },
+    {
+      "id": "inventory-eplus-neverland",
+      "name": "イープラス ネバーランド 一般発売",
+      "url": "https://eplus.jp/sf/detail/3777090001",
+      "mode": "eplus_inventory",
+      "state": "ok",
+      "message": "個別回 23件（空席 0／受付中 22／終了 1／未確認 0）",
+      "checked": "2027-01-01T13:13:52+09:00",
+      "count": 1
+    },
+    {
+      "id": "eplus-theater",
+      "name": "イープラス 東京演劇・芝居",
+      "url": "https://eplus.jp/sf/play/theater/tokyo",
+      "mode": "eplus_list",
+      "state": "no_data",
+      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
+      "checked": "2027-01-01T13:14:07+09:00",
+      "count": 0
+    },
+    {
+      "id": "eplus-musical",
+      "name": "イープラス 東京ミュージカル",
+      "url": "https://eplus.jp/sf/play/musical/tokyo",
+      "mode": "eplus_list",
+      "state": "no_data",
+      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
+      "checked": "2027-01-01T13:14:17+09:00",
+      "count": 0
+    },
+    {
+      "id": "corich-discovery",
+      "name": "CoRich舞台芸術 公開公演一覧（許可確認後）",
+      "url": "https://stage.corich.jp/stage/search?sort=start",
+      "mode": "corich_list",
+      "state": "link",
+      "message": "公開データの自動利用許可を確認するまでリンクのみ",
+      "checked": "2027-01-01T13:14:17+09:00",
+      "count": 0
+    },
+    {
+      "id": "pia-play",
+      "name": "チケットぴあ 演劇",
+      "url": "https://t.pia.jp/stage/play/",
+      "mode": "pia_list",
+      "state": "no_data",
+      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
+      "checked": "2027-01-01T13:14:26+09:00",
+      "count": 0
+    },
+    {
+      "id": "lawson-play",
+      "name": "ローチケ 東京演劇・ステージ",
+      "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+      "mode": "lawson_list",
+      "state": "ok",
+      "message": "公開公演・受付情報 13件",
+      "checked": "2027-01-01T13:14:29+09:00",
+      "count": 13
+    },
+    {
+      "id": "green-boxinbox",
+      "name": "シアターグリーン BOX in BOX THEATER",
+      "url": "https://theater-green.com/events/theater/?id=boxinbox",
+      "mode": "green_list",
+      "state": "ok",
+      "message": "劇場公式 公演 7件（個別上演時刻は表から確認できた範囲）",
+      "checked": "2027-01-01T13:14:46+09:00",
+      "count": 7
+    },
+    {
+      "id": "green-bigtree",
+      "name": "シアターグリーン BIG TREE THEATER",
+      "url": "https://theater-green.com/events/theater/?id=bigtree",
+      "mode": "green_list",
+      "state": "ok",
+      "message": "劇場公式 公演 8件（個別上演時刻は表から確認できた範囲）",
+      "checked": "2027-01-01T13:15:04+09:00",
+      "count": 8
+    },
+    {
+      "id": "green-base",
+      "name": "シアターグリーン BASE THEATER",
+      "url": "https://theater-green.com/events/theater/?id=base",
+      "mode": "green_list",
+      "state": "ok",
+      "message": "劇場公式 公演 8件（個別上演時刻は表から確認できた範囲）",
+      "checked": "2027-01-01T13:15:22+09:00",
+      "count": 8
+    },
+    {
+      "id": "honda-group",
+      "name": "本多劇場グループ",
+      "url": "https://www.honda-geki.com/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:15:36+09:00",
+      "count": 0
+    },
+    {
+      "id": "owlspot",
+      "name": "あうるすぽっと",
+      "url": "https://www.owlspot.jp/events/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:15:38+09:00",
+      "count": 0
+    },
+    {
+      "id": "globe",
+      "name": "東京グローブ座",
+      "url": "https://www.tglobe.net/s/tg/live/jyo2027",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:15:41+09:00",
+      "count": 0
+    },
+    {
+      "id": "sunmall",
+      "name": "シアターサンモール",
+      "url": "https://theatersunmall.server-shared.com/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:15:44+09:00",
+      "count": 0
+    },
+    {
+      "id": "eplus-2.5musical",
+      "name": "イープラス 東京2.5次元",
+      "url": "https://eplus.jp/sf/play/2.5musical/tokyo",
+      "mode": "eplus_list",
+      "state": "no_data",
+      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
+      "checked": "2027-01-01T13:15:47+09:00",
+      "count": 0
+    },
+    {
+      "id": "eplus-dance",
+      "name": "イープラス 東京ダンス",
+      "url": "https://eplus.jp/sf/play/dance/tokyo",
+      "mode": "eplus_list",
+      "state": "no_data",
+      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
+      "checked": "2027-01-01T13:15:52+09:00",
+      "count": 0
+    },
+    {
+      "id": "eplus-kabuki",
+      "name": "イープラス 東京歌舞伎",
+      "url": "https://eplus.jp/sf/play/kabuki/tokyo",
+      "mode": "eplus_list",
+      "state": "error",
+      "message": "HTTP Error 503: Service Unavailable",
+      "checked": "2027-01-01T13:15:52+09:00",
+      "count": 0
+    },
+    {
+      "id": "milano",
+      "name": "THEATER MILANO-Za",
+      "url": "https://milano-za.jp/events/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:05+09:00",
+      "count": 0
+    },
+    {
+      "id": "crea",
+      "name": "シアタークリエ",
+      "url": "https://crea.tohostage.com/lineup/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:08+09:00",
+      "count": 0
+    },
+    {
+      "id": "spacezero",
+      "name": "こくみん共済 coop ホール／スペース・ゼロ",
+      "url": "https://www.spacezero.co.jp/schedule",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:13+09:00",
+      "count": 0
+    },
+    {
+      "id": "kabukiza",
+      "name": "歌舞伎座",
+      "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:27+09:00",
+      "count": 0
+    },
+    {
+      "id": "red",
+      "name": "赤坂RED/THEATER",
+      "url": "https://www.red-theater.net/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:30+09:00",
+      "count": 0
+    },
+    {
+      "id": "theatre1010",
+      "name": "THEATRE1010",
+      "url": "https://www.t1010.jp/html/schedule/2027/2027_01.html",
+      "mode": "structured",
+      "state": "blocked",
+      "message": "robots.txt の許可を確認できません",
+      "checked": "2027-01-01T13:16:45+09:00",
+      "count": 0
+    },
+    {
+      "id": "southern",
+      "name": "紀伊國屋サザンシアター TAKASHIMAYA",
+      "url": "https://store.kinokuniya.co.jp/event/1794718337/",
+      "mode": "structured",
+      "state": "no_data",
+      "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
+      "checked": "2027-01-01T13:16:48+09:00",
       "count": 0
     }
-  ]
+  ],
+  "coverage": {
+    "targetCount": 100,
+    "matchedCount": 17,
+    "currentVenues": 24,
+    "note": "候補名の完全一致。別名は未集計。公演のない劇場は未収録。"
+  }
 }
