@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T13:16:48+09:00",
+  "generatedAt": "2027-01-01T17:16:46+09:00",
   "origin": "自動巡回結果（取得失敗は既存情報保持）",
   "events": [
     {
@@ -628,7 +628,7 @@
           "date": "2027-01-08",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -637,7 +637,7 @@
           "date": "2027-01-09",
           "time": "18:00",
           "status": "soldout",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -646,7 +646,7 @@
           "date": "2027-01-10",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -655,7 +655,7 @@
           "date": "2027-01-10",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -664,7 +664,7 @@
           "date": "2027-01-11",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -673,7 +673,7 @@
           "date": "2027-01-13",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -682,7 +682,7 @@
           "date": "2027-01-13",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -691,7 +691,7 @@
           "date": "2027-01-14",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -700,7 +700,7 @@
           "date": "2027-01-15",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -709,7 +709,7 @@
           "date": "2027-01-16",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -718,7 +718,7 @@
           "date": "2027-01-16",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -727,7 +727,7 @@
           "date": "2027-01-19",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -736,7 +736,7 @@
           "date": "2027-01-20",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -745,7 +745,7 @@
           "date": "2027-01-20",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -754,7 +754,7 @@
           "date": "2027-01-22",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -763,7 +763,7 @@
           "date": "2027-01-23",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -772,7 +772,7 @@
           "date": "2027-01-26",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -781,7 +781,7 @@
           "date": "2027-01-27",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -790,7 +790,7 @@
           "date": "2027-01-27",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -799,7 +799,7 @@
           "date": "2027-01-28",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -808,7 +808,7 @@
           "date": "2027-01-29",
           "time": "13:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -817,7 +817,7 @@
           "date": "2027-01-29",
           "time": "18:00",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -826,7 +826,7 @@
           "date": "2027-01-30",
           "time": "12:30",
           "status": "on_sale",
-          "updated": "2027-01-01T13:13:52+09:00",
+          "updated": "2027-01-01T17:16:16+09:00",
           "url": "https://eplus.jp/sf/detail/3777090001",
           "channel": "イープラス 一般発売",
           "statusNote": "販売窓口の受付状況（劇場全体の残席ではありません）"
@@ -1067,7 +1067,7 @@
           "end": "2027-01-03",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1114,7 +1114,7 @@
           "end": "2027-06-30",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1161,7 +1161,7 @@
           "end": "2027-01-03",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1208,7 +1208,7 @@
           "end": "2027-02-12",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1263,7 +1263,7 @@
           "end": "2027-01-16",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         },
         {
@@ -1271,7 +1271,7 @@
           "end": "2027-01-08",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1312,7 +1312,7 @@
           "date": "2027-01-02",
           "time": "",
           "status": "unknown",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
           "channel": "ローチケ",
           "statusNote": "上演日確認済み。開演時刻・回別残席未確認"
@@ -1328,7 +1328,7 @@
           "end": "2027-01-02",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1375,7 +1375,7 @@
           "end": "2027-01-26",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1422,7 +1422,7 @@
           "end": "2027-01-26",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1469,7 +1469,7 @@
           "end": "2027-01-05",
           "status": "soldout",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1516,7 +1516,7 @@
           "end": "2027-01-31",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1563,7 +1563,7 @@
           "end": "2027-01-07",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -1604,7 +1604,7 @@
           "date": "2027-01-04",
           "time": "",
           "status": "unknown",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
           "channel": "ローチケ",
           "statusNote": "上演日確認済み。開演時刻・回別残席未確認"
@@ -1620,7 +1620,7 @@
           "end": "2027-01-04",
           "status": "on_sale",
           "channel": "ローチケ",
-          "updated": "2027-01-01T13:14:29.628602+09:00",
+          "updated": "2027-01-01T17:16:40.592583+09:00",
           "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230"
         }
       ]
@@ -2432,7 +2432,7 @@
       "mode": "shiki_inventory",
       "state": "no_data",
       "message": "作品名・東京・残席表示を確認できません",
-      "checked": "2027-01-01T13:13:41+09:00",
+      "checked": "2027-01-01T17:16:05+09:00",
       "count": 0
     },
     {
@@ -2442,7 +2442,7 @@
       "mode": "shiki_inventory",
       "state": "no_data",
       "message": "作品名・東京・残席表示を確認できません",
-      "checked": "2027-01-01T13:13:43+09:00",
+      "checked": "2027-01-01T17:16:07+09:00",
       "count": 0
     },
     {
@@ -2452,7 +2452,7 @@
       "mode": "shiki_inventory",
       "state": "no_data",
       "message": "個別回の明示的な残席・受付情報を確認できません",
-      "checked": "2027-01-01T13:13:45+09:00",
+      "checked": "2027-01-01T17:16:09+09:00",
       "count": 0
     },
     {
@@ -2462,7 +2462,7 @@
       "mode": "shiki_inventory",
       "state": "no_data",
       "message": "作品名・東京・残席表示を確認できません",
-      "checked": "2027-01-01T13:13:47+09:00",
+      "checked": "2027-01-01T17:16:11+09:00",
       "count": 0
     },
     {
@@ -2472,7 +2472,7 @@
       "mode": "shiki_inventory",
       "state": "no_data",
       "message": "個別回の明示的な残席・受付情報を確認できません",
-      "checked": "2027-01-01T13:13:49+09:00",
+      "checked": "2027-01-01T17:16:13+09:00",
       "count": 0
     },
     {
@@ -2482,7 +2482,7 @@
       "mode": "eplus_inventory",
       "state": "ok",
       "message": "個別回 23件（空席 0／受付中 22／終了 1／未確認 0）",
-      "checked": "2027-01-01T13:13:52+09:00",
+      "checked": "2027-01-01T17:16:16+09:00",
       "count": 1
     },
     {
@@ -2490,9 +2490,9 @@
       "name": "イープラス 東京演劇・芝居",
       "url": "https://eplus.jp/sf/play/theater/tokyo",
       "mode": "eplus_list",
-      "state": "no_data",
-      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
-      "checked": "2027-01-01T13:14:07+09:00",
+      "state": "error",
+      "message": "HTTP Error 503: Service Unavailable",
+      "checked": "2027-01-01T17:16:18+09:00",
       "count": 0
     },
     {
@@ -2502,7 +2502,7 @@
       "mode": "eplus_list",
       "state": "no_data",
       "message": "公開ページから明示情報を抽出できません。既存情報を維持",
-      "checked": "2027-01-01T13:14:17+09:00",
+      "checked": "2027-01-01T17:16:28+09:00",
       "count": 0
     },
     {
@@ -2522,7 +2522,7 @@
       "mode": "pia_list",
       "state": "no_data",
       "message": "公開ページから明示情報を抽出できません。既存情報を維持",
-      "checked": "2027-01-01T13:14:26+09:00",
+      "checked": "2027-01-01T17:16:38+09:00",
       "count": 0
     },
     {
@@ -2532,7 +2532,7 @@
       "mode": "lawson_list",
       "state": "ok",
       "message": "公開公演・受付情報 13件",
-      "checked": "2027-01-01T13:14:29+09:00",
+      "checked": "2027-01-01T17:16:40+09:00",
       "count": 13
     },
     {
@@ -2610,9 +2610,9 @@
       "name": "イープラス 東京2.5次元",
       "url": "https://eplus.jp/sf/play/2.5musical/tokyo",
       "mode": "eplus_list",
-      "state": "no_data",
-      "message": "公開ページから明示情報を抽出できません。既存情報を維持",
-      "checked": "2027-01-01T13:15:47+09:00",
+      "state": "error",
+      "message": "HTTP Error 503: Service Unavailable",
+      "checked": "2027-01-01T17:16:40+09:00",
       "count": 0
     },
     {
@@ -2622,7 +2622,7 @@
       "mode": "eplus_list",
       "state": "no_data",
       "message": "公開ページから明示情報を抽出できません。既存情報を維持",
-      "checked": "2027-01-01T13:15:52+09:00",
+      "checked": "2027-01-01T17:16:46+09:00",
       "count": 0
     },
     {
@@ -2632,7 +2632,7 @@
       "mode": "eplus_list",
       "state": "error",
       "message": "HTTP Error 503: Service Unavailable",
-      "checked": "2027-01-01T13:15:52+09:00",
+      "checked": "2027-01-01T17:16:46+09:00",
       "count": 0
     },
     {
