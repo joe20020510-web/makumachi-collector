@@ -174,5 +174,256 @@
     "url": "https://kan-geki.tokyo/",
     "mode": "link",
     "genre": "舞台"
+  },
+  {
+    "id": "inventory-shiki-lion",
+    "event_id": "shiki-lion",
+    "title": "ライオンキング",
+    "venue": "有明四季劇場",
+    "name": "劇団四季 ライオンキング 残席",
+    "url": "https://www.shiki.jp/applause/lionking/ticket_schedule/",
+    "mode": "shiki_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "inventory-shiki-aladdin",
+    "event_id": "shiki-aladdin",
+    "title": "アラジン",
+    "venue": "電通四季劇場［海］",
+    "name": "劇団四季 アラジン 残席",
+    "url": "https://www.shiki.jp/applause/aladdin/ticket_schedule/",
+    "mode": "shiki_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "inventory-shiki-frozen",
+    "event_id": "shiki-frozen",
+    "title": "アナと雪の女王",
+    "venue": "JR東日本四季劇場［春］",
+    "name": "劇団四季 アナと雪の女王 残席",
+    "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4023&rid=0084",
+    "mode": "shiki_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "inventory-shiki-bttf",
+    "event_id": "shiki-bttf",
+    "title": "バック・トゥ・ザ・フューチャー",
+    "venue": "JR東日本四季劇場［秋］",
+    "name": "劇団四季 バック・トゥ・ザ・フューチャー 残席",
+    "url": "https://www.shiki.jp/applause/backtothefuture/ticket_schedule/",
+    "mode": "shiki_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "inventory-shiki-robot",
+    "event_id": "shiki-robot",
+    "title": "ロボット・イン・ザ・ガーデン",
+    "venue": "自由劇場",
+    "name": "劇団四季 ロボット・イン・ザ・ガーデン 残席",
+    "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4008&rid=0085",
+    "mode": "shiki_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "inventory-eplus-neverland",
+    "event_id": "horipro-neverland",
+    "title": "ファインディング・ネバーランド",
+    "venue": "日生劇場",
+    "name": "イープラス ネバーランド 一般発売",
+    "url": "https://eplus.jp/sf/detail/3777090001",
+    "mode": "eplus_inventory",
+    "genre": "ミュージカル"
+  },
+  {
+    "id": "eplus-theater",
+    "name": "イープラス 東京演劇・芝居",
+    "url": "https://eplus.jp/sf/play/theater/tokyo",
+    "mode": "eplus_list",
+    "genre": "演劇",
+    "interval": "inventory",
+    "pages": 6
+  },
+  {
+    "id": "eplus-musical",
+    "name": "イープラス 東京ミュージカル",
+    "url": "https://eplus.jp/sf/play/musical/tokyo",
+    "mode": "eplus_list",
+    "genre": "ミュージカル",
+    "interval": "inventory",
+    "pages": 4
+  },
+  {
+    "id": "corich-discovery",
+    "name": "CoRich舞台芸術 公開公演一覧（許可確認後）",
+    "url": "https://stage.corich.jp/stage/search?sort=start",
+    "mode": "corich_list",
+    "genre": "舞台",
+    "pages": 5,
+    "enabled": false
+  },
+  {
+    "id": "pia-play",
+    "name": "チケットぴあ 演劇",
+    "url": "https://t.pia.jp/stage/play/",
+    "mode": "pia_list",
+    "genre": "演劇",
+    "interval": "inventory",
+    "extra_urls": [
+      "https://t.pia.jp/pia/event/event.do?eventCd=2645443",
+      "https://t.pia.jp/pia/event/event.do?eventCd=2691440",
+      "https://t.pia.jp/pia/event/event.do?eventCd=2690047"
+    ]
+  },
+  {
+    "id": "lawson-play",
+    "name": "ローチケ 東京演劇・ステージ",
+    "url": "https://l-tike.com/search/?pref=13&tig=200,210,220,230",
+    "mode": "lawson_list",
+    "genre": "演劇",
+    "interval": "inventory"
+  },
+  {
+    "id": "green-boxinbox",
+    "name": "シアターグリーン BOX in BOX THEATER",
+    "url": "https://theater-green.com/events/theater/?id=boxinbox",
+    "mode": "green_list",
+    "genre": "演劇",
+    "venue": "シアターグリーン BOX in BOX THEATER"
+  },
+  {
+    "id": "green-bigtree",
+    "name": "シアターグリーン BIG TREE THEATER",
+    "url": "https://theater-green.com/events/theater/?id=bigtree",
+    "mode": "green_list",
+    "genre": "演劇",
+    "venue": "シアターグリーン BIG TREE THEATER"
+  },
+  {
+    "id": "green-base",
+    "name": "シアターグリーン BASE THEATER",
+    "url": "https://theater-green.com/events/theater/?id=base",
+    "mode": "green_list",
+    "genre": "演劇",
+    "venue": "シアターグリーン BASE THEATER"
+  },
+  {
+    "id": "honda-group",
+    "name": "本多劇場グループ",
+    "url": "https://www.honda-geki.com/",
+    "mode": "structured",
+    "genre": "演劇",
+    "detail_pattern": "^/(honda|suzunari|ekimae|offoff|geki|rakuen|711|b1|tops)/?$"
+  },
+  {
+    "id": "owlspot",
+    "name": "あうるすぽっと",
+    "url": "https://www.owlspot.jp/events/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "あうるすぽっと",
+    "detail_pattern": "^/events/[^/]+\\.html$"
+  },
+  {
+    "id": "globe",
+    "name": "東京グローブ座",
+    "url": "https://www.tglobe.net/s/tg/live/jyo2027",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "東京グローブ座"
+  },
+  {
+    "id": "sunmall",
+    "name": "シアターサンモール",
+    "url": "https://theatersunmall.server-shared.com/",
+    "mode": "structured",
+    "genre": "演劇",
+    "venue": "シアターサンモール"
+  },
+  {
+    "id": "eplus-2.5musical",
+    "name": "イープラス 東京2.5次元",
+    "url": "https://eplus.jp/sf/play/2.5musical/tokyo",
+    "mode": "eplus_list",
+    "genre": "2.5次元",
+    "interval": "inventory",
+    "pages": 2
+  },
+  {
+    "id": "eplus-dance",
+    "name": "イープラス 東京ダンス",
+    "url": "https://eplus.jp/sf/play/dance/tokyo",
+    "mode": "eplus_list",
+    "genre": "ダンス",
+    "interval": "inventory",
+    "pages": 2
+  },
+  {
+    "id": "eplus-kabuki",
+    "name": "イープラス 東京歌舞伎",
+    "url": "https://eplus.jp/sf/play/kabuki/tokyo",
+    "mode": "eplus_list",
+    "genre": "歌舞伎",
+    "interval": "inventory",
+    "pages": 2
+  },
+  {
+    "id": "milano",
+    "name": "THEATER MILANO-Za",
+    "venue": "THEATER MILANO-Za",
+    "url": "https://milano-za.jp/events/",
+    "mode": "structured",
+    "genre": "演劇",
+    "detail_pattern": "^/events/[^/]+/?$"
+  },
+  {
+    "id": "crea",
+    "name": "シアタークリエ",
+    "venue": "シアタークリエ",
+    "url": "https://crea.tohostage.com/lineup/",
+    "mode": "structured",
+    "genre": "演劇"
+  },
+  {
+    "id": "spacezero",
+    "name": "こくみん共済 coop ホール／スペース・ゼロ",
+    "venue": "こくみん共済 coop ホール／スペース・ゼロ",
+    "url": "https://www.spacezero.co.jp/schedule",
+    "mode": "structured",
+    "genre": "演劇",
+    "detail_pattern": "^/schedule/[^/]+/?$"
+  },
+  {
+    "id": "kabukiza",
+    "name": "歌舞伎座",
+    "venue": "歌舞伎座",
+    "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
+    "mode": "structured",
+    "genre": "演劇",
+    "detail_pattern": "^/theaters/kabukiza/play/[^/]+/?$"
+  },
+  {
+    "id": "red",
+    "name": "赤坂RED/THEATER",
+    "venue": "赤坂RED/THEATER",
+    "url": "https://www.red-theater.net/",
+    "mode": "structured",
+    "genre": "演劇"
+  },
+  {
+    "id": "theatre1010",
+    "name": "THEATRE1010",
+    "venue": "THEATRE1010",
+    "url": "https://www.t1010.jp/html/schedule/2027/2027_01.html",
+    "mode": "structured",
+    "genre": "演劇"
+  },
+  {
+    "id": "southern",
+    "name": "紀伊國屋サザンシアター TAKASHIMAYA",
+    "venue": "紀伊國屋サザンシアター TAKASHIMAYA",
+    "url": "https://store.kinokuniya.co.jp/event/1794718337/",
+    "mode": "structured",
+    "genre": "演劇"
   }
 ]
