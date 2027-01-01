@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T11:27:50+09:00",
+  "generatedAt": "2027-01-01T12:56:47+09:00",
   "origin": "自動巡回結果（取得失敗は既存情報保持）",
   "events": [
     {
@@ -13,7 +13,7 @@
       "end": "2027-02-07",
       "url": "https://kageki.hankyu.co.jp/revue/2026/elisabeth/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01T11:26:10+09:00",
+      "updated": "2027-01-01T12:55:07+09:00",
       "price": null,
       "offers": [
         {
@@ -123,7 +123,7 @@
       "end": "2027-03-28",
       "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/ticket_tokyo.html",
       "sourceId": "takarazuka",
-      "updated": "2027-01-01T11:26:10+09:00",
+      "updated": "2027-01-01T12:55:07+09:00",
       "price": 3500,
       "offers": [
         {
@@ -310,7 +310,7 @@
       "end": "2027-01-03",
       "url": "https://www.nntt.jac.go.jp/ballet/nutcracker/index.html",
       "sourceId": "nntt",
-      "updated": "2027-01-01T11:26:15+09:00",
+      "updated": "2027-01-01T12:55:12+09:00",
       "price": null,
       "offers": [],
       "sales": [
@@ -830,7 +830,7 @@
       "ageOn": "unknown",
       "kind": "age",
       "status": "unknown",
-      "updated": "2027-01-01T11:26:17+09:00"
+      "updated": "2027-01-01T12:55:13+09:00"
     },
     {
       "id": "nntt-u39",
@@ -843,7 +843,7 @@
       "ageOn": "unknown",
       "kind": "age",
       "status": "unknown",
-      "updated": "2027-01-01T11:26:17+09:00"
+      "updated": "2027-01-01T12:55:13+09:00"
     },
     {
       "id": "nbs-u25",
@@ -866,7 +866,7 @@
       "mode": "takarazuka",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T11:26:10+09:00",
+      "checked": "2027-01-01T12:55:07+09:00",
       "count": 2
     },
     {
@@ -876,7 +876,7 @@
       "mode": "nntt",
       "state": "ok",
       "message": "1件の明示情報を抽出",
-      "checked": "2027-01-01T11:26:15+09:00",
+      "checked": "2027-01-01T12:55:12+09:00",
       "count": 1
     },
     {
@@ -886,7 +886,7 @@
       "mode": "nntt_youth",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T11:26:17+09:00",
+      "checked": "2027-01-01T12:55:13+09:00",
       "count": 2
     },
     {
@@ -896,7 +896,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:26:19+09:00",
+      "checked": "2027-01-01T12:55:16+09:00",
       "count": 0
     },
     {
@@ -906,7 +906,7 @@
       "mode": "shiki",
       "state": "ok",
       "message": "2件の明示情報を抽出",
-      "checked": "2027-01-01T11:26:29+09:00",
+      "checked": "2027-01-01T12:55:26+09:00",
       "count": 2
     },
     {
@@ -916,7 +916,7 @@
       "mode": "horipro",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:26:49+09:00",
+      "checked": "2027-01-01T12:55:45+09:00",
       "count": 0
     },
     {
@@ -926,7 +926,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:26:52+09:00",
+      "checked": "2027-01-01T12:55:49+09:00",
       "count": 0
     },
     {
@@ -936,7 +936,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:05+09:00",
+      "checked": "2027-01-01T12:56:02+09:00",
       "count": 0
     },
     {
@@ -946,7 +946,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:08+09:00",
+      "checked": "2027-01-01T12:56:05+09:00",
       "count": 0
     },
     {
@@ -956,7 +956,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:11+09:00",
+      "checked": "2027-01-01T12:56:08+09:00",
       "count": 0
     },
     {
@@ -966,7 +966,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:14+09:00",
+      "checked": "2027-01-01T12:56:11+09:00",
       "count": 0
     },
     {
@@ -976,7 +976,7 @@
       "mode": "structured",
       "state": "blocked",
       "message": "robots.txt の許可を確認できません",
-      "checked": "2027-01-01T11:27:15+09:00",
+      "checked": "2027-01-01T12:56:12+09:00",
       "count": 0
     },
     {
@@ -986,7 +986,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:26+09:00",
+      "checked": "2027-01-01T12:56:23+09:00",
       "count": 0
     },
     {
@@ -996,7 +996,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:29+09:00",
+      "checked": "2027-01-01T12:56:26+09:00",
       "count": 0
     },
     {
@@ -1006,7 +1006,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:32+09:00",
+      "checked": "2027-01-01T12:56:29+09:00",
       "count": 0
     },
     {
@@ -1016,7 +1016,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:35+09:00",
+      "checked": "2027-01-01T12:56:33+09:00",
       "count": 0
     },
     {
@@ -1026,7 +1026,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:38+09:00",
+      "checked": "2027-01-01T12:56:36+09:00",
       "count": 0
     },
     {
@@ -1036,7 +1036,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:41+09:00",
+      "checked": "2027-01-01T12:56:38+09:00",
       "count": 0
     },
     {
@@ -1046,7 +1046,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:44+09:00",
+      "checked": "2027-01-01T12:56:41+09:00",
       "count": 0
     },
     {
@@ -1056,7 +1056,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:47+09:00",
+      "checked": "2027-01-01T12:56:44+09:00",
       "count": 0
     },
     {
@@ -1066,7 +1066,7 @@
       "mode": "structured",
       "state": "no_data",
       "message": "明示的な機械可読情報なし。既存データを保持し、公式リンクで確認。",
-      "checked": "2027-01-01T11:27:50+09:00",
+      "checked": "2027-01-01T12:56:47+09:00",
       "count": 0
     },
     {
@@ -1076,7 +1076,7 @@
       "mode": "link",
       "state": "link",
       "message": "公式リンクのみ。自動抽出対象外。",
-      "checked": "2027-01-01T11:27:50+09:00",
+      "checked": "2027-01-01T12:56:47+09:00",
       "count": 0
     }
   ]
